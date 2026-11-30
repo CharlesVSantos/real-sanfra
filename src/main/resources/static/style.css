@@ -1,0 +1,145 @@
+:root {
+    --bordo: #5C1115;
+    --bordo-escuro: #36080A;
+    --roxo: #3B1A78;
+    --dourado: #F2C010;
+    --dourado-hover: #d4a608;
+    --branco: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--bordo-escuro) 0%, var(--bordo) 50%, var(--roxo) 100%);
+    padding: 20px;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 400px;
+}
+
+.login-card {
+    background-color: var(--branco);
+    padding: 2.5rem 2rem;
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+    border-top: 6px solid var(--dourado);
+}
+
+.escudo-wrapper {
+    text-align: center;
+    margin-bottom: 1.8rem;
+}
+
+.escudo {
+    width: 115px;
+    height: auto;
+    margin-bottom: 0.75rem;
+    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.2));
+}
+
+.escudo-wrapper h1 {
+    color: var(--bordo);
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+
+.subtitulo {
+    color: var(--roxo);
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.input-group {
+    margin-bottom: 1.2rem;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 0.4rem;
+    color: #333;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border: 2px solid #DDD;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: var(--roxo);
+}
+
+.senha-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.senha-wrapper input {
+    padding-right: 45px;
+}
+
+#toggleSenha {
+    position: absolute;
+    right: 12px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.1rem;
+}
+
+.erro-msg {
+    color: #D93025;
+    font-size: 0.85rem;
+    margin-bottom: 1rem;
+    text-align: center;
+    min-height: 18px;
+}
+
+.btn-entrar {
+    width: 100%;
+    padding: 0.9rem;
+    background-color: var(--dourado);
+    color: var(--bordo-escuro);
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+.btn-entrar:hover {
+    background-color: var(--dourado-hover);
+}
+
+.btn-entrar:active {
+    transform: scale(0.98);
+}
+
+@media (max-width: 360px) {
+    .login-card {
+        padding: 1.8rem 1.2rem;
+    }
+    .escudo {
+        width: 95px;
+    }
+}

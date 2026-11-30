@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Real Sanfra Society</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="login-container">
+    <div class="login-card">
+        <!-- Escudo acima de login e senha -->
+        <div class="escudo-wrapper">
+            <img src="escudo-real-sanfra.png" alt="Escudo Real Sanfra" class="escudo">
+            <h1>REAL SANFRA</h1>
+            <span class="subtitulo">Futebol Society • Desde 2010</span>
+        </div>
+
+        <form id="loginForm" action="/login" method="POST">
+            <div class="input-group">
+                <label for="login">Usuário</label>
+                <input type="text" id="login" name="login" placeholder="Digite seu usuário" required>
+            </div>
+
+            <div class="input-group">
+                <label for="senha">Senha</label>
+                <div class="senha-wrapper">
+                    <input type="password" id="senha" name="senha" placeholder="Digite sua senha" required>
+                    <button type="button" id="toggleSenha" aria-label="Mostrar senha">👁️</button>
+                </div>
+            </div>
+
+            <p id="mensagemErro" class="erro-msg"></p>
+
+            <button type="submit" class="btn-entrar">ENTRAR</button>
+        </form>
+    </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
