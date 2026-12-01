@@ -31,6 +31,11 @@ document.addEventListener("DOMContentLoaded", () => {
                 else classeResultado = "empate";
             }
 
+            // Mostra botão de WhatsApp apenas se o jogo ainda estiver AGENDADO
+            const botaoZap = j.status === "AGENDADO"
+                ? `<button class="btn-whatsapp" onclick="convocarWhatsApp('${j.adversario}', '${j.dataHora}', '${j.localJogo}', '${j.tipo}')">📲 Convocar</button>`
+                : "";
+
             const card = document.createElement("div");
             card.className = `jogo-card ${classeResultado}`;
             card.innerHTML = `
@@ -47,6 +52,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 </div>
 
                 <div class="jogo-acoes">
+                    ${botaoZap}
                     <button class="btn-placar" onclick="lancarPlacar(${j.id}, '${j.adversario}')">
                         ${j.status === "FINALIZADO" ? "✏️ Editar Placar" : "⚽ Lançar Placar"}
                     </button>
@@ -56,6 +62,44 @@ document.addEventListener("DOMContentLoaded", () => {
             listaJogos.appendChild(card);
         });
     }
+
+    // Monta e abre a lista de presença pronta no WhatsApp
+    window.convocarWhatsApp = (adversario, dataHora, localJogo, tipo) => {
+        const dataFormatada = formatarData(dataHora);
+
+        const mensagem =
+            `🏆 *CONVOCAÇÃO - REAL SANFRA SOCIETY* 🏆
+━━━━━━━━━━━━━━━━━━━━
+⚽ *Real Sanfra* 🆚 *${adversario}*
+🏅 *Tipo:* ${tipo}
+📅 *Data:* ${dataFormatada}
+📍 *Local:* ${localJogo}
+⏰ *Chegar 20 min antes!*
+
+📋 *LISTA DE PRESENÇA (Bora confirmar!)*
+🧤 *Goleiros:*
+1 - 
+2 - 
+
+🏃‍♂️ *Linha:*
+1 - 
+2 - 
+3 - 
+4 - 
+5 - 
+6 - 
+7 - 
+8 - 
+9 - 
+10 - 
+11 - 
+12 - 
+
+⚠️ _Quem confirmar e não puder ir, avisar com antecedência!_`;
+
+        const url = `https://wa.me{encodeURIComponent(mensagem)}`;
+        window.open(url, "_blank");
+    };
 
     form.addEventListener("submit", async (e) => {
         e.preventDefault();

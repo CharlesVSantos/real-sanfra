@@ -126,3 +126,21 @@
     cursor: pointer;
     font-size: 1.1rem;
 }
+.btn-whatsapp {
+    background-color: #25D366;
+    color: #FFFFFF;
+    border: none;
+    padding: 0.55rem 0.9rem;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 0.85rem;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: background-color 0.2s;
+}
+
+.btn-whatsapp:hover {
+    background-color: #1EBE5D;
+}
