@@ -45,7 +45,8 @@ body {
     width: 115px;
     height: auto;
     margin-bottom: 0.75rem;
-    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.2));
+    mix-blend-mode: multiply;
+    filter: contrast(1.08);
 }
 
 .escudo-wrapper h1 {
