@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usuários - Real Sanfra Society</title>
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="usuarios.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="nav-brand">
+        <img src="escudo-real-sanfra.png" alt="Escudo Real Sanfra" class="nav-escudo">
+        <div>
+            <h2>REAL SANFRA</h2>
+            <span>Controle de Acessos • Diretoria</span>
+        </div>
+    </div>
+    <div class="nav-user">
+        <a href="/home.html" class="btn-voltar">⬅ Voltar ao Painel</a>
+        <a href="/logout" class="btn-sair">Sair</a>
+    </div>
+</header>
+
+<main class="container">
+
+    <!-- Formulário de Novo Acesso -->
+    <section class="card-cadastro">
+        <h3>🔐 Cadastrar Novo Usuário</h3>
+        <form id="formUsuario" class="form-grid">
+            <input type="text" id="nome" placeholder="Nome completo" required>
+            <input type="text" id="login" placeholder="Usuário de acesso (ex: joao.sanfra)" required>
+            <input type="password" id="senha" placeholder="Senha inicial" required>
+
+            <select id="cargo" required>
+                <option value="JOGADOR">⚽ Jogador</option>
+                <option value="ADMIN">👑 Diretoria (Admin)</option>
+            </select>
+
+            <button type="submit" class="btn-salvar">CRIAR ACESSO</button>
+        </form>
+        <p id="msgFeedback" class="feedback-msg"></p>
+    </section>
+
+    <!-- Lista de Usuários Cadastrados -->
+    <h3 class="secao-titulo">Usuários com Acesso ao Sistema</h3>
+    <section id="listaUsuarios" class="lista-usuarios">
+        <!-- Preenchido via JavaScript -->
+    </section>
+
+</main>
+
+<script src="usuarios.js"></script>
+</body>
+</html>

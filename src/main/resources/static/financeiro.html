@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caixa - Real Sanfra Society</title>
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="financeiro.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="nav-brand">
+        <img src="escudo-real-sanfra.png" alt="Escudo Real Sanfra" class="nav-escudo">
+        <div>
+            <h2>REAL SANFRA</h2>
+            <span>Controle Financeiro • Caixa</span>
+        </div>
+    </div>
+    <div class="nav-user">
+        <a href="/home.html" class="btn-voltar">⬅ Voltar ao Painel</a>
+        <a href="/logout" class="btn-sair">Sair</a>
+    </div>
+</header>
+
+<main class="container">
+
+    <!-- Cards de Resumo Financeiro -->
+    <section class="grid-resumo">
+        <div class="stat-card">
+            <span class="stat-titulo">Total de Entradas</span>
+            <strong id="totalEntradas" class="stat-valor positivo">R$ 0,00</strong>
+        </div>
+        <div class="stat-card">
+            <span class="stat-titulo">Total de Saídas</span>
+            <strong id="totalSaidas" class="stat-valor negativo">R$ 0,00</strong>
+        </div>
+        <div class="stat-card card-saldo">
+            <span class="stat-titulo">Saldo Atual em Caixa</span>
+            <strong id="saldoAtual" class="stat-valor">R$ 0,00</strong>
+        </div>
+    </section>
+
+    <!-- Formulário de Lançamento -->
+    <section class="card-cadastro">
+        <h3>💰 Novo Lançamento no Caixa</h3>
+        <form id="formCaixa" class="form-grid">
+            <input type="text" id="descricao" placeholder="Descrição (ex: Mensalidade João / Quadra)" required>
+
+            <select id="tipo" required>
+                <option value="ENTRADA">➕ Entrada (+)</option>
+                <option value="SAIDA">➖ Saída (-)</option>
+            </select>
+
+            <select id="categoria" required>
+                <option value="Mensalidade">Mensalidade</option>
+                <option value="Aluguel Quadra">Aluguel da Quadra</option>
+                <option value="Arbitragem">Arbitragem</option>
+                <option value="Uniforme / Material">Uniforme / Material</option>
+                <option value="Patrocínio / Rifa">Patrocínio / Rifa</option>
+                <option value="Outros">Outros</option>
+            </select>
+
+            <input type="number" id="valor" placeholder="Valor (R$)" step="0.01" min="0.01" required>
+            <input type="date" id="dataMovimentacao" required>
+
+            <button type="submit" class="btn-salvar">LANÇAR</button>
+        </form>
+    </section>
+
+    <!-- Extrato -->
+    <h3 class="secao-titulo">Extrato de Movimentações</h3>
+    <section id="listaMovimentacoes" class="lista-extrato">
+        <!-- Preenchido via JavaScript -->
+    </section>
+
+</main>
+
+<script src="financeiro.js"></script>
+</body>
+</html>

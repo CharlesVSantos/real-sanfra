@@ -8,7 +8,6 @@
 </head>
 <body>
 
-<!-- Barra Superior -->
 <header class="navbar">
     <div class="nav-brand">
         <img src="escudo-real-sanfra.png" alt="Escudo Real Sanfra" class="nav-escudo">
@@ -24,12 +23,11 @@
     </div>
 </header>
 
-<!-- Conteúdo Principal -->
 <main class="container">
 
-    <!-- Destaque: Próximo Jogo -->
-    <section class="card-proximo-jogo">
-        <div class="tag-destaque">PRÓXIMO JOGO • AMISTOSO</div>
+    <!-- Destaque: Próximo Jogo (Dinâmico) -->
+    <section class="card-proximo-jogo" id="cardProximoJogo">
+        <div class="tag-destaque" id="jogoTipo">PRÓXIMO JOGO</div>
         <div class="confronto">
             <div class="time">
                 <img src="escudo-real-sanfra.png" alt="Real Sanfra">
@@ -38,28 +36,28 @@
             <div class="vs">X</div>
             <div class="time">
                 <div class="escudo-adversario">⚽</div>
-                <strong>Unidos da Vila FC</strong>
+                <strong id="jogoAdversario">Nenhum jogo marcado</strong>
             </div>
         </div>
-        <p class="info-jogo">📅 Sábado, às 16h00 • 📍 Arena Society</p>
+        <p class="info-jogo" id="jogoInfo">Agende a próxima partida no menu Jogos e Placares</p>
     </section>
 
-    <!-- Resumo Rápido (KPIs) -->
+    <!-- Resumo Rápido (KPIs Reais do Banco) -->
     <section class="grid-resumo">
         <div class="stat-card">
-            <span class="stat-titulo">Jogos na Temporada</span>
-            <strong class="stat-valor">18</strong>
-            <span class="stat-detalhe">12V • 3E • 3D</span>
+            <span class="stat-titulo">Jogos Disputados</span>
+            <strong class="stat-valor" id="statJogos">0</strong>
+            <span class="stat-detalhe" id="statRetrospecto">0V • 0E • 0D</span>
         </div>
         <div class="stat-card">
             <span class="stat-titulo">Elenco Ativo</span>
-            <strong class="stat-valor">22</strong>
-            <span class="stat-detalhe">Jogadores cadastrados</span>
+            <strong class="stat-valor" id="statElenco">0</strong>
+            <span class="stat-detalhe" id="statArtilheiro">Artilheiro: -</span>
         </div>
         <div class="stat-card">
             <span class="stat-titulo">Caixa do Time</span>
-            <strong class="stat-valor positivo">R$ 1.450,00</strong>
-            <span class="stat-detalhe">Mensalidades em dia</span>
+            <strong class="stat-valor positivo" id="statCaixa">R$ 0,00</strong>
+            <span class="stat-detalhe">Saldo atualizado</span>
         </div>
     </section>
 
@@ -71,15 +69,19 @@
             <h4>Elenco e Jogadores</h4>
             <p>Cadastrar atletas, posições, números e estatísticas.</p>
         </a>
+        <a href="usuarios.html" class="menu-card">
+            <span class="icone">🔐</span>
+            <h4>Usuários e Acessos</h4>
+            <p>Cadastrar logins para a diretoria e jogadores.</p>
+        </a>
 
-
-        <a href="#" class="menu-card">
+        <a href="jogos.html" class="menu-card">
             <span class="icone">📅</span>
             <h4>Jogos e Placares</h4>
             <p>Marcar partidas, registrar gols e histórico.</p>
         </a>
 
-        <a href="#" class="menu-card">
+        <a href="financeiro.html" class="menu-card">
             <span class="icone">💰</span>
             <h4>Financeiro / Caixa</h4>
             <p>Controle de mensalidades, quadra e uniformes.</p>
@@ -88,7 +90,7 @@
         <a href="#" class="menu-card">
             <span class="icone">🏆</span>
             <h4>História e Títulos</h4>
-            <p>Conquistas do Real Sanfra desde 2010.</p>
+            <p>Conquistas do Real Sanfra desde 10/04/2010.</p>
         </a>
     </section>
 

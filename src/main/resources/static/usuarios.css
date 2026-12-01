@@ -1,0 +1,112 @@
+.btn-voltar {
+    color: var(--branco);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 0.45rem 0.9rem;
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 6px;
+}
+
+.card-cadastro {
+    background: var(--branco);
+    padding: 1.5rem;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    border-top: 5px solid var(--dourado);
+    margin-bottom: 2rem;
+}
+
+.card-cadastro h3 {
+    color: var(--bordo);
+    margin-bottom: 1rem;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 0.8rem;
+}
+
+.form-grid input,
+.form-grid select {
+    padding: 0.75rem;
+    border: 2px solid #DDD;
+    border-radius: 8px;
+    font-size: 0.95rem;
+}
+
+.btn-salvar {
+    background-color: var(--roxo);
+    color: var(--branco);
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 0.75rem;
+}
+
+.feedback-msg {
+    margin-top: 0.8rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #C62828;
+}
+
+/* Lista de Usuários */
+.lista-usuarios {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.usuario-item {
+    background: var(--branco);
+    padding: 1rem 1.4rem;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.04);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    border-left: 5px solid var(--roxo);
+}
+
+.usuario-item.admin {
+    border-left-color: var(--dourado);
+}
+
+.usuario-info h4 {
+    color: var(--texto);
+    font-size: 1rem;
+    margin-bottom: 0.2rem;
+}
+
+.usuario-info span {
+    font-size: 0.85rem;
+    color: #666;
+}
+
+.badge-cargo {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    background: #EEE;
+    color: var(--roxo);
+    margin-left: 8px;
+}
+
+.usuario-item.admin .badge-cargo {
+    background: var(--bordo);
+    color: var(--dourado);
+}
+
+.btn-excluir {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.1rem;
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogos e Placares - Real Sanfra Society</title>
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="jogos.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="nav-brand">
+        <img src="escudo-real-sanfra.png" alt="Escudo Real Sanfra" class="nav-escudo">
+        <div>
+            <h2>REAL SANFRA</h2>
+            <span>Agenda de Jogos e Placares</span>
+        </div>
+    </div>
+    <div class="nav-user">
+        <a href="/home.html" class="btn-voltar">⬅ Voltar ao Painel</a>
+        <a href="/logout" class="btn-sair">Sair</a>
+    </div>
+</header>
+
+<main class="container">
+
+    <!-- Formulário para Agendar Partida -->
+    <section class="card-cadastro">
+        <h3>📅 Marcar Nova Partida</h3>
+        <form id="formJogo" class="form-grid">
+            <input type="text" id="adversario" placeholder="Nome do Time Adversário" required>
+            <input type="datetime-local" id="dataHora" required>
+            <input type="text" id="localJogo" placeholder="Quadra / Arena" required>
+
+            <select id="tipo" required>
+                <option value="Amistoso">🤝 Amistoso</option>
+                <option value="Campeonato">🏆 Campeonato</option>
+                <option value="Festival">🎉 Festival</option>
+            </select>
+
+            <button type="submit" class="btn-salvar">AGENDAR JOGO</button>
+        </form>
+    </section>
+
+    <!-- Lista de Jogos -->
+    <h3 class="secao-titulo">Partidas do Real Sanfra</h3>
+    <section id="listaJogos" class="lista-jogos">
+        <!-- Preenchido via JavaScript -->
+    </section>
+
+</main>
+
+<script src="jogos.js"></script>
+</body>
+</html>
