@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel - Real Sanfra Society</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+<!-- Barra Superior -->
+<header class="navbar">
+    <div class="nav-brand">
+        <img src="escudo-real-sanfra.png" alt="Escudo Real Sanfra" class="nav-escudo">
+        <div>
+            <h2>REAL SANFRA</h2>
+            <span>Society • Desde 10/04/2010</span>
+        </div>
+    </div>
+
+    <div class="nav-user">
+        <span id="boasVindas">Carregando...</span>
+        <a href="/logout" class="btn-sair">Sair</a>
+    </div>
+</header>
+
+<!-- Conteúdo Principal -->
+<main class="container">
+
+    <!-- Destaque: Próximo Jogo -->
+    <section class="card-proximo-jogo">
+        <div class="tag-destaque">PRÓXIMO JOGO • AMISTOSO</div>
+        <div class="confronto">
+            <div class="time">
+                <img src="escudo-real-sanfra.png" alt="Real Sanfra">
+                <strong>Real Sanfra</strong>
+            </div>
+            <div class="vs">X</div>
+            <div class="time">
+                <div class="escudo-adversario">⚽</div>
+                <strong>Unidos da Vila FC</strong>
+            </div>
+        </div>
+        <p class="info-jogo">📅 Sábado, às 16h00 • 📍 Arena Society</p>
+    </section>
+
+    <!-- Resumo Rápido (KPIs) -->
+    <section class="grid-resumo">
+        <div class="stat-card">
+            <span class="stat-titulo">Jogos na Temporada</span>
+            <strong class="stat-valor">18</strong>
+            <span class="stat-detalhe">12V • 3E • 3D</span>
+        </div>
+        <div class="stat-card">
+            <span class="stat-titulo">Elenco Ativo</span>
+            <strong class="stat-valor">22</strong>
+            <span class="stat-detalhe">Jogadores cadastrados</span>
+        </div>
+        <div class="stat-card">
+            <span class="stat-titulo">Caixa do Time</span>
+            <strong class="stat-valor positivo">R$ 1.450,00</strong>
+            <span class="stat-detalhe">Mensalidades em dia</span>
+        </div>
+    </section>
+
+    <!-- Menu de Módulos do Sistema -->
+    <h3 class="secao-titulo">Gestão do Clube</h3>
+    <section class="grid-menu">
+        <a href="#" class="menu-card">
+            <span class="icone">👕</span>
+            <h4>Elenco e Jogadores</h4>
+            <p>Cadastrar atletas, posições, números e estatísticas.</p>
+        </a>
+
+        <a href="#" class="menu-card">
+            <span class="icone">📅</span>
+            <h4>Jogos e Placares</h4>
+            <p>Marcar partidas, registrar gols e histórico.</p>
+        </a>
+
+        <a href="#" class="menu-card">
+            <span class="icone">💰</span>
+            <h4>Financeiro / Caixa</h4>
+            <p>Controle de mensalidades, quadra e uniformes.</p>
+        </a>
+
+        <a href="#" class="menu-card">
+            <span class="icone">🏆</span>
+            <h4>História e Títulos</h4>
+            <p>Conquistas do Real Sanfra desde 2010.</p>
+        </a>
+    </section>
+
+</main>
+
+<script src="home.js"></script>
+</body>
+</html>

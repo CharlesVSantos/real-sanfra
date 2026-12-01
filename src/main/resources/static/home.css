@@ -1,0 +1,247 @@
+:root {
+    --bordo: #5C1115;
+    --bordo-escuro: #36080A;
+    --roxo: #3B1A78;
+    --dourado: #F2C010;
+    --fundo: #F4F4F6;
+    --branco: #FFFFFF;
+    --texto: #222222;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--fundo);
+    color: var(--texto);
+}
+
+/* Navbar */
+.navbar {
+    background: linear-gradient(90deg, var(--bordo-escuro) 0%, var(--bordo) 60%, var(--roxo) 100%);
+    color: var(--branco);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 4px solid var(--dourado);
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-escudo {
+    width: 48px;
+    height: auto;
+    background: var(--branco);
+    border-radius: 50%;
+    padding: 3px;
+}
+
+.nav-brand h2 {
+    font-size: 1.25rem;
+    letter-spacing: 1px;
+}
+
+.nav-brand span {
+    font-size: 0.8rem;
+    color: var(--dourado);
+}
+
+.nav-user {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 0.95rem;
+}
+
+.btn-sair {
+    background-color: var(--dourado);
+    color: var(--bordo-escuro);
+    text-decoration: none;
+    padding: 0.45rem 1rem;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    transition: opacity 0.2s;
+}
+
+.btn-sair:hover {
+    opacity: 0.9;
+}
+
+/* Container */
+.container {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1.2rem;
+}
+
+/* Próximo Jogo */
+.card-proximo-jogo {
+    background: var(--branco);
+    border-radius: 14px;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    border-left: 6px solid var(--roxo);
+    margin-bottom: 1.8rem;
+}
+
+.tag-destaque {
+    display: inline-block;
+    background-color: var(--roxo);
+    color: var(--branco);
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 1rem;
+}
+
+.confronto {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 1rem;
+}
+
+.time {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.time img {
+    width: 65px;
+    mix-blend-mode: multiply;
+}
+
+.escudo-adversario {
+    width: 65px;
+    height: 65px;
+    background: #EEE;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+}
+
+.vs {
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: var(--bordo);
+}
+
+.info-jogo {
+    color: #555;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* Estatísticas */
+.grid-resumo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.stat-card {
+    background: var(--branco);
+    padding: 1.2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.stat-titulo {
+    font-size: 0.85rem;
+    color: #666;
+    font-weight: 600;
+}
+
+.stat-valor {
+    font-size: 1.6rem;
+    color: var(--bordo);
+}
+
+.stat-valor.positivo {
+    color: #1E7E34;
+}
+
+.stat-detalhe {
+    font-size: 0.8rem;
+    color: #888;
+}
+
+/* Menu de Módulos */
+.secao-titulo {
+    margin-bottom: 1rem;
+    color: var(--bordo-escuro);
+    font-size: 1.2rem;
+}
+
+.grid-menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1rem;
+}
+
+.menu-card {
+    background: var(--branco);
+    padding: 1.5rem;
+    border-radius: 12px;
+    text-decoration: none;
+    color: var(--texto);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    border-bottom: 4px solid transparent;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.menu-card:hover {
+    transform: translateY(-4px);
+    border-bottom-color: var(--dourado);
+}
+
+.menu-card .icone {
+    font-size: 2rem;
+    display: block;
+    margin-bottom: 0.8rem;
+}
+
+.menu-card h4 {
+    color: var(--roxo);
+    margin-bottom: 0.4rem;
+}
+
+.menu-card p {
+    font-size: 0.85rem;
+    color: #666;
+    line-height: 1.4;
+}
+
+@media (max-width: 500px) {
+    .navbar {
+        padding: 1rem;
+        justify-content: center;
+        text-align: center;
+    }
+    .confronto {
+        gap: 1rem;
+    }
+}
