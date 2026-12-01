@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elenco - Real Sanfra Society</title>
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="elenco.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="nav-brand">
+        <img src="escudo-real-sanfra.png" alt="Escudo Real Sanfra" class="nav-escudo">
+        <div>
+            <h2>REAL SANFRA</h2>
+            <span>Elenco Oficial • Society</span>
+        </div>
+    </div>
+    <div class="nav-user">
+        <a href="/home.html" class="btn-voltar">⬅ Voltar ao Painel</a>
+        <a href="/logout" class="btn-sair">Sair</a>
+    </div>
+</header>
+
+<main class="container">
+
+    <!-- Formulário de Cadastro -->
+    <section class="card-cadastro">
+        <h3>➕ Cadastrar Novo Jogador</h3>
+        <form id="formJogador" class="form-grid">
+            <input type="text" id="nome" placeholder="Nome completo" required>
+            <input type="text" id="apelido" placeholder="Apelido em campo (ex: Canhota)">
+            <input type="number" id="numeroCamisa" placeholder="Nº Camisa" min="1" max="99" required>
+
+            <select id="posicao" required>
+                <option value="">Selecione a posição...</option>
+                <option value="Goleiro">🧤 Goleiro</option>
+                <option value="Fixo">🛡️ Fixo</option>
+                <option value="Ala">⚡ Ala</option>
+                <option value="Pivô">🎯 Pivô</option>
+            </select>
+
+            <button type="submit" class="btn-salvar">SALVAR ATLETA</button>
+        </form>
+    </section>
+
+    <!-- Lista / Cards dos Jogadores -->
+    <div class="topo-lista">
+        <h3 class="secao-titulo">Jogadores Inscritos (<span id="totalAtletas">0</span>)</h3>
+    </div>
+
+    <section id="listaElenco" class="grid-elenco">
+        <!-- Preenchido via JavaScript -->
+    </section>
+
+</main>
+
+<script src="elenco.js"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+.btn-voltar {
+    color: var(--branco);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 0.45rem 0.9rem;
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 6px;
+}
+
+.btn-voltar:hover {
+    background: rgba(255,255,255,0.1);
+}
+
+.card-cadastro {
+    background: var(--branco);
+    padding: 1.5rem;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    border-top: 5px solid var(--dourado);
+    margin-bottom: 2rem;
+}
+
+.card-cadastro h3 {
+    color: var(--bordo);
+    margin-bottom: 1rem;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 0.8rem;
+}
+
+.form-grid input,
+.form-grid select {
+    padding: 0.75rem;
+    border: 2px solid #DDD;
+    border-radius: 8px;
+    font-size: 0.95rem;
+}
+
+.form-grid input:focus,
+.form-grid select:focus {
+    outline: none;
+    border-color: var(--roxo);
+}
+
+.btn-salvar {
+    background-color: var(--roxo);
+    color: var(--branco);
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 0.75rem;
+    transition: opacity 0.2s;
+}
+
+.btn-salvar:hover {
+    opacity: 0.9;
+}
+
+/* Cards de Jogadores */
+.grid-elenco {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 1rem;
+}
+
+.jogador-card {
+    background: var(--branco);
+    border-radius: 12px;
+    padding: 1.2rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-left: 5px solid var(--bordo);
+    position: relative;
+}
+
+.jogador-topo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 0.8rem;
+}
+
+.camisa-badge {
+    width: 46px;
+    height: 46px;
+    background: linear-gradient(135deg, var(--bordo), var(--roxo));
+    color: var(--dourado);
+    font-weight: 900;
+    font-size: 1.2rem;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.jogador-info h4 {
+    color: var(--texto);
+    font-size: 1.05rem;
+}
+
+.jogador-info span {
+    font-size: 0.82rem;
+    color: var(--roxo);
+    font-weight: 700;
+}
+
+.jogador-acoes {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #EEE;
+    padding-top: 0.8rem;
+    margin-top: 0.5rem;
+}
+
+.btn-gol {
+    background: #E8F5E9;
+    color: #1E7E34;
+    border: 1px solid #C8E6C9;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.btn-gol:hover {
+    background: #C8E6C9;
+}
+
+.btn-excluir {
+    background: none;
+    border: none;
+    color: #C62828;
+    cursor: pointer;
+    font-size: 1rem;
+    padding: 4px;
+}
